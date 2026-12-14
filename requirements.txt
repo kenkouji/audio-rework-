@@ -1,0 +1,17 @@
+# Core (lightweight, zero-cost, CPU-friendly)
+requests>=2.32.0
+python-dotenv>=1.0.1
+psutil>=6.0.0
+
+# Live stock data (free, no API key)
+yfinance>=0.2.54
+
+# Free unlimited fallback TTS
+edge-tts>=7.0.0
+
+# Offline local Kokoro-82M voice (am_onyx)
+kokoro-onnx>=0.4.0
+soundfile>=0.12.1
+
+# Optional: local anime voice cloning (best on GPU or 12GB+ RAM)
+# chatterbox-tts

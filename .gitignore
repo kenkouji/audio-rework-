@@ -1,0 +1,17 @@
+# Secrets & local state (NEVER commit)
+.env
+memory.json
+provider_cooldowns.json
+
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated audio & large offline model binaries (downloaded via setup.sh)
+output/
+kokoro-v1.0.onnx
+voices-v1.0.bin
+*.wav
+*.mp3
